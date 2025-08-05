@@ -9,6 +9,7 @@ Este espacio está dedicado a documentar el funcionamiento, arquitectura y uso d
 - CI/CD y Pruebas: Detalles sobre la integración continua y pruebas automatizadas.
 - Historial de Cambios: Registro de versiones y mejoras implementadas.
 - Preguntas Frecuentes: Respuestas a dudas comunes sobre el uso y desarrollo.
+
 -Manual de instalación.
 
 Enlaces útiles
