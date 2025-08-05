@@ -5,24 +5,23 @@ Este manual explica cómo instalar y ejecutar la aplicación Control de Hallazgo
 Requisitos previos
 
 - Tener instalado Git  
-- Tener instalado Java (versión 11 o superior)  
-- Tener un IDE como IntelliJ IDEA o Eclipse  
-- Tener acceso a una base de datos (por ejemplo, MySQL)  
-- Tener Maven configurado (si el proyecto lo usa)
-
-Pasos para instalar
+- Servidor de Aplicación: Apache Tomcat 9
+- Servidor Web: Integrado en Tomcat
+- Base de Datos: PostgreSQL (instancia en la nube)
+- IDE: Visual Studio Code
+- Sistema Operativo recomendado: Windows 11
 
 1. Clonar el repositorio
    ```bash
    git clone https://github.com/catalinamorales12/ControlHallazgosGP12.git
 - Importar el proyecto en tu IDE
 - Abre tu IDE y selecciona “Importar proyecto”.
-- Elige el tipo de proyecto (por ejemplo, Maven).
+- Elige el tipo de proyecto.
 - Espera a que se descarguen las dependencias.
 - Configurar la base de datos
 - Crea una base de datos llamada gp12_hallazgos.
-- Actualiza el archivo de configuración con tus credenciales (por ejemplo, en application.properties o config.yml).
+- Actualiza el archivo de configuración con tus credenciales.
 - Ejecutar la aplicación
-- Desde tu IDE, ejecuta la clase principal (por ejemplo, Main.java o Application.java).
+- Desde tu IDE, ejecuta la clase principal.
 - La app debería iniciar en http://localhost:8080 (ajusta según tu configuración).
 
